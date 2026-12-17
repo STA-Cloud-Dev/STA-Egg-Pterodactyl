@@ -24,7 +24,7 @@ Bộ **Egg Pterodactyl** do [STA Cloud Dev](https://github.com/STA-Cloud-Dev) ph
 | --- | :---: | --- |
 | AI | 1 | OpenClaw Gateway |
 | Ngôn ngữ lập trình | 7 | Bun, C#/.NET, Go, Java, Node.js, Python và Rust |
-| PHP và Web | 4 | PHP Web, Laravel, WordPress và phpMyAdmin |
+| PHP và Web | 4 | PHP Web, Laravel, WordPress và phpMyAdmin; PHP 8.6 mặc định |
 | Minecraft | 9 | Vanilla, Paper, Fabric, Forge, Folia, CanvasMC và proxy |
 | Proxy | 2 | STAShield và Velocity |
 | Voice Server | 1 | LavaLink |
@@ -49,14 +49,16 @@ Bộ **Egg Pterodactyl** do [STA Cloud Dev](https://github.com/STA-Cloud-Dev) ph
 | Python Generic | [`code-languages/PythonGeneric.json`](code-languages/PythonGeneric.json) | Python 3.15 mặc định, Python 3.11–3.14 và Python 3.10 legacy/EOL. |
 | Rust Generic | [`code-languages/RustGeneric.json`](code-languages/RustGeneric.json) | Rust 1.100 ổn định mặc định hoặc rolling stable; build bằng Cargo. |
 
+Xem thêm danh sách image, biến cấu hình và hướng dẫn build cho các Egg ngôn ngữ tại [`code-languages/README.md`](code-languages/README.md).
+
 ### PHP và Web
 
 | Egg | Tệp | Runtime / ghi chú |
 | --- | --- | --- |
-| STACloud PHP Web | [`Web/PHPweb.json`](Web/PHPweb.json) | Hosting PHP generic, hỗ trợ PHP 5.6 đến 8.5. |
-| STACloud Laravel | [`Web/Laravel.json`](Web/Laravel.json) | Laravel 12/13, Composer và public web root; hỗ trợ PHP 8.3 đến 8.5. |
-| STACloud WordPress | [`Web/WordPress.json`](Web/WordPress.json) | Tự động cài WordPress, hỗ trợ PHP 8.2 đến 8.5. |
-| STACloud phpMyAdmin | [`Web/phpMyAdmin.json`](Web/phpMyAdmin.json) | phpMyAdmin standalone tại `/`, hỗ trợ kết nối database và PHP 5.6 đến 8.5. |
+| STACloud PHP Web | [`Web/PHPweb.json`](Web/PHPweb.json) | Hosting PHP generic; PHP 8.6 mặc định, hỗ trợ PHP 5.6–8.6. |
+| STACloud Laravel | [`Web/Laravel.json`](Web/Laravel.json) | Cài Laravel stable mới nhất hoặc chọn phiên bản cụ thể; PHP 8.6 mặc định, hỗ trợ PHP 5.6–8.6. |
+| STACloud WordPress | [`Web/WordPress.json`](Web/WordPress.json) | Cài WordPress tự động, chọn phiên bản; PHP 8.6 mặc định, hỗ trợ PHP 5.6–8.6. |
+| STACloud phpMyAdmin | [`Web/phpMyAdmin.json`](Web/phpMyAdmin.json) | phpMyAdmin standalone tại `/`, chọn phiên bản và cấu hình database/TLS; PHP 8.6 mặc định, hỗ trợ PHP 5.6–8.6. |
 
 ### Minecraft
 
@@ -111,6 +113,8 @@ Trước khi đưa server vào sử dụng, hãy xác nhận:
 - So sánh file JSON mới với cấu hình hiện tại để tránh mất thay đổi quan trọng.
 - Không sửa trực tiếp file Egg gốc nếu không cần thiết; ưu tiên cập nhật từ repository.
 - Với runtime hoặc package EOL, chỉ sử dụng cho migration hoặc hệ thống cô lập và lên kế hoạch nâng cấp.
+- Các lựa chọn PHP legacy/EOL chỉ dành cho ứng dụng cũ; ưu tiên PHP 8.6 hoặc phiên bản còn được dự án ứng dụng hỗ trợ.
+- Khi cài Laravel, chọn phiên bản PHP tương thích với phiên bản Laravel và dependency của ứng dụng.
 
 ## Lưu ý bảo mật và vận hành
 
